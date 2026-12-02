@@ -207,3 +207,7 @@ span {
     font-weight: 600;
     min-width: 280px;
 }
+
+.text-animation span {
+    position: relative;
+}
