@@ -509,3 +509,9 @@ footer {
     padding: 40px 0;
     background-color: var(--second-bg-color);
 }
+
+.footer .social {
+    text-align: center;
+    padding-bottom: 25px;
+    color: var(--main-color);
+}
