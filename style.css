@@ -555,3 +555,8 @@ footer {
 .footer ul li a:hover {
     border-bottom: 3px solid var(--main-color);
 }
+
+a {
+    color: var(--text-color);
+    transition: 0.3s ease;
+}
