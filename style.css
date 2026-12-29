@@ -584,3 +584,18 @@ footer {
         min-width: 30vw;
     }
 }
+
+@media (max-width: 991px) {
+    header {
+        padding: 2rem 3%;
+    }
+    section {
+        padding: 10rem 3% 2rem;
+    }
+    .contact form {
+        flex-direction: column;
+    }
+    .footer  {
+        padding: 2rem 3%;
+    }   
+}
