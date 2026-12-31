@@ -666,4 +666,7 @@ footer {
     .services-container {
         grid-template-columns: repeat(1, 1fr);
     }
+    .projects-box {
+        grid-template-columns: repeat(1, 1fr);
+    }
 }
